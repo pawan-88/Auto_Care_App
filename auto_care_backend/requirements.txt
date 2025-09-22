@@ -1,0 +1,28 @@
+# core
+Django==5.2.6
+djangorestframework==3.16.1
+djangorestframework-simplejwt==5.5.1
+
+# async / realtime
+channels==4.3.1
+channels-redis==4.3.0
+daphne==4.0.0
+
+# task queue
+celery==5.5.3
+redis>=4.6,<7
+
+# DB
+psycopg2-binary==2.9.10
+dj-database-url
+
+# env / config
+django-environ
+python-dotenv
+
+# helpful
+django-cors-headers
+Pillow
+
+# optional for deployment
+gunicorn
