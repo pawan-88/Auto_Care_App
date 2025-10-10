@@ -1,7 +1,7 @@
 from django.urls import path
-from .views import BookingListCreateView
+from .views import BookingListCreateView, BookingDetailView
 
 urlpatterns = [
     path("", BookingListCreateView.as_view(), name="booking-list-create"),
-    #path("api/bookings/", include("apps.bookings.api.urls")),
+    path("<int:pk>/", BookingDetailView.as_view(), name="booking-detail"),
 ]
